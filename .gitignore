@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# AI Agents & Assistants
+.agents/
+.kiro/
+.gemini/
+.claude/
+.cursor/
+.copilot/
+
+# Credentials & Tokens (Backup fallback, though stored globally)
+credentials.json
+google-slides-token.json
+token.json
